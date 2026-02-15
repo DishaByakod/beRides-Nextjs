@@ -5,7 +5,7 @@ export default function Home() {
   return (
     <div className="max-w-6xl mx-auto px-4 py-12">
       <div className="text-center mb-16">
-        <h1 className="text-4xl md:text-6xl font-bold text-gray-900 mb-6">
+        <h1 className="text-4xl md:text-6xl text-gray-800 font-bold mb-6">
           beRides.com
         </h1>
         <p className="text-xl text-gray-600 max-w-2xl mx-auto mb-8">
@@ -50,18 +50,18 @@ export default function Home() {
         </div>
         <div className="text-center p-6 bg-white rounded-lg shadow-sm border border-gray-200">
           <div className="w-12 h-12 bg-green-100 rounded-lg flex items-center justify-center mx-auto mb-4">
-            <Heart className="text-green-500"/>
+            <Heart className="text-green-500" />
           </div>
           <h3 className="text-xl font-semibold text-gray-900 mb-3">Simple</h3>
-          <p className="italic text-gray-600">
-            Clean and easy to understand
-          </p>
+          <p className="italic text-gray-600">Clean and easy to understand</p>
         </div>
         <div className="text-center p-6 bg-white rounded-lg shadow-sm border border-gray-200">
           <div className="w-12 h-12 bg-purple-100 rounded-lg flex items-center justify-center mx-auto mb-4">
-            <Smartphone className="text-purple-500"/>
+            <Smartphone className="text-purple-500" />
           </div>
-          <h3 className="text-xl font-semibold text-gray-900 mb-3">Responsive</h3>
+          <h3 className="text-xl font-semibold text-gray-900 mb-3">
+            Responsive
+          </h3>
           <p className="italic text-gray-600">
             Works perfectly on all devices and screen sizes
           </p>
